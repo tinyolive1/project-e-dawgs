@@ -31,17 +31,3 @@
 6-bcrypt is used for password hashing.
 <br/>
 7-cookies are used for persistent login.
-
-
-## Creator notes:
-
-This project took me about 18 days to finish, my initial drive to make this project was in december of 2025 when i joined a mental health related discord server,
-<br/>
-in this server, i found supportive people and made friends, but i started noticing a strange phenomena in this server which was e-kittens.
-<br/>
-There were alot of them it made my blood boil, i was so depressed when i found out that this mental support community was in fact a den for e-kittens.
-<br/>
-I was commited to build my own discord from what i saw, i even wrote in my about me "on a mission to neutralize e-kittens".
-<br/>
-Then i developed other motives like wanting to invite my friends and stuff, but my heart was broken when i couldn't deploy this project because i didn't have a credit card.
-<br/>
